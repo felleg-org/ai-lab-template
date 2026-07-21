@@ -1,6 +1,6 @@
 ---
-title: "Mon Projet IA"
-description: "Description de mon projet"
+title: "Mon Projet"
+description: "Remplace par la description de ton projet"
 category: "Web App"
 audience: "Tous"
 screenshot: "screenshot.png"
@@ -11,18 +11,15 @@ video: ""
 
 Bienvenue dans mon projet !
 
-## Prerequisites
+## GitHub Pages
 
-...
+Ce projet deploie automatiquement sur GitHub Pages a chaque push sur `main`.
 
-## Installation
+**Activation (1 fois) :**
+1. Va dans Settings → Pages de ton repo
+2. Source : **GitHub Actions**
+3. Le site sera accessible a `https://felleg-org.github.io/<ton-repo>/`
 
-...
+## Pour commencer
 
-## Usage
-
-...
-
-## A propos
-
-Ce projet a ete cree dans le cadre de l'AI Lab.
+Remplace le contenu de ce README et le code dans `index.html` par ton projet.
