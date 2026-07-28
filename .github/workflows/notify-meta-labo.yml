@@ -3,7 +3,6 @@ name: Notify meta-labo
 on:
   push:
     branches: [main]
-    paths: [README.md]
 
 jobs:
   notify:
